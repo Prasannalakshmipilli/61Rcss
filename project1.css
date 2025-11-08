@@ -1,0 +1,164 @@
+body{
+    margin: 0;
+}
+.header{
+    height: 50px;
+    display: flex;
+    justify-content:space-between ;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap:10px;
+    flex-wrap: wrap;
+}
+.icon_area{
+    margin-left:10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icon_name{
+    font-weight: bolder;
+}
+menu-area{
+    margin-right: 10px ;
+}
+li{
+    padding:5px;
+    border-radius:2px;
+    transition : transform 0.5s; background-color: 0.5s;
+ 
+}
+li:hover{
+    transform: scale(1.1);
+    background-color: aliceblue;
+    border-bottom: 2px solid black;
+    cursor: pointer;
+}
+.main_content {
+    background-image: url('https://wallpaper.dog/large/10732954.jpg');
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover; /* makes image fill area */
+    background-position: center; /* centers image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+
+.services{
+    display:flex ;
+    flex:wrap;
+    width: 100%;
+    margin-top:20px;
+    justify-content:space-evenly ;
+}
+.services_heading{
+    text-align: center;
+}
+
+/* .card1,.card2,.card3,.card4,.card5,.card6,.card7,.card8,.card9,.card10{ */
+.car1,.car2,.car3,.card_image1,.card_image2,.card_image3{
+    max-width: 300px;
+    border:1px solid black;
+    text-align: center;
+    border-radius: 5px;
+    
+
+}
+h1{
+    background-color: lightblue;
+    text-align: center;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  padding: 40px;
+  background-color: aliceblue;
+}
+
+.side_img {
+  max-width: 500px;
+  height: auto;
+  border: 1px solid black;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px gray;
+  margin: 10px;
+}
+
+.side_text {
+  max-width: 500px;
+  text-align: justify;
+  margin: 10px;
+}
+
+
+
+
+/* .side_img{
+    max-width: 500px;
+border:1px solid black; 
+height: auto;
+display: block;
+border-radius: 8px;
+margin-left: 20px;
+box-shadow: inset;}
+.side_text{
+    max-width: 500px;
+    text-align: justify; */
+
+.card1,.card2,.card3,.card4,.card5,.card6,.card7,.card8,.card9,.card10{
+  max-width: 400px;
+  cursor: pointer;  
+}
+.card1:hover,.card2:hover,.card3:hover,.card4:hover,.card5:hover,.card6:hover,.card7:hover,.card8:hover,.card9:hover,.card10:hover{
+    transform: scale(1.1);
+
+}
+.gallery_text{
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 80px;
+
+}
+.footer{
+    text-align: center;
+    background-color: rgb(54,28,28);
+    color: aliceblue;
+    padding: 10px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+@media only screen and(max-width:700px){
+    .gallery{
+        display: flex;
+        flex-wrap: wrap;
+           justify-content: center;
+       
+
+    }
+    .side_text{
+         padding: 10px;
+         
+    }
+    .card1,.card2,.card3{
+        margin-bottom: 10px;
+    }
+    .gallery_text{
+        position: static;
+    }
+
+}
